@@ -473,7 +473,7 @@ function sendWhatsAppOrder() {
 
     }
 
-    let message = "Përshëndetje Amina's Dekor! 🌿\n\n";
+    let message = "Përshëndetje Kanita Gifts! 🌿\n\n";
 
     message += "Dëshiroj të informohem për këto produkte:\n\n";
 
@@ -530,7 +530,7 @@ contactWhatsApp.addEventListener("click", event => {
     }
 
     const message =
-        "Përshëndetje Amina's Dekor! Dëshiroj të informohem për dekorimet.";
+        "Përshëndetje Kanita Gifts! Dëshiroj të informohem për dekorimet.";
 
     const url =
         "https://wa.me/" +
